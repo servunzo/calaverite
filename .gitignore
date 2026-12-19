@@ -1,0 +1,33 @@
+# Build
+/build
+/*/build
+/*/*/build
+.gradle/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+# IDE
+.idea/
+*.iml
+.DS_Store
+# Rahasia — JANGAN PERNAH commit
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+google-services.json
+play-service-account*.json
+*.env
+.env*
+secrets/
+# Vault (repo privat di-link lewat path, bukan disalin)
+vault/
+*-vault/
+# Log tes manual
+logs/
+*.hprof
